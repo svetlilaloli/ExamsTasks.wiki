@@ -1,1 +1,3 @@
-Welcome to the ExamsTasks wiki!
+Welcome to the Exams Tasks wiki!
+
+This wiki contains the problem descriptions of C# Advanced Course exams.
